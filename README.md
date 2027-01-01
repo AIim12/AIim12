@@ -49,12 +49,6 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-## 🐍 Contribution snake
-
-<p align="center"><img src="https://raw.githubusercontent.com/AIim12/AIim12/output/snake.svg" alt="Snake eating my contribution graph" width="100%"></p>
-
-<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
-
 ## 🤝 Connect with me
 
 <p align="center"><b><a href="https://github.com/AIim12">GitHub</a></b> · <b><a href="https://github.com/izzettin12">University GitHub</a></b></p>
