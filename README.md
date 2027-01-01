@@ -1,5 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Izzeldeen Marie", Software Engineering Student" width="100%"></p>
-
+<p align="center"><img src="assets/banner.svg?v=2" alt="Izzeldeen Marie, Software Engineering Student" width="100%"></p>
 <p align="center"><img src="assets/typing.svg" alt="Python, FastAPI and React. Turning ideas into working apps." width="100%"></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
